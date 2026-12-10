@@ -1,0 +1,62 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    O Equinox é um projeto de referência que mostra como organizar uma aplicação .NET com
+    responsabilidades bem separadas. Abaixo estão as principais funcionalidades disponíveis no site.
+</p>
+
+<div class="row mb-4">
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Clientes</h5>
+                <ul class="card-text">
+                    <li>Listar, cadastrar, editar e remover clientes.</li>
+                    <li>Consultar o histórico de alterações de cada cliente, registrado como eventos.</li>
+                    <li>Cadastrar e editar exige a permissão de escrita; remover exige a permissão de remoção.</li>
+                </ul>
+                <a asp-area="" asp-controller="Customer" asp-action="Index" class="card-link mt-auto">Ver a lista de clientes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">API</h5>
+                <ul class="card-text">
+                    <li>Os mesmos casos de uso de clientes expostos por uma Web API.</li>
+                    <li>Acesso protegido por autenticação.</li>
+                    <li>Documentação interativa com Swagger.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Identity</h5>
+                <ul class="card-text">
+                    <li>Registro de novos usuários e login.</li>
+                    <li>Permissões por usuário, que definem o que cada um pode fazer no site.</li>
+                </ul>
+                <a asp-area="Identity" asp-page="/Account/Login" class="card-link mt-auto">Ir para o login</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Arquitetura</h5>
+                <ul class="card-text">
+                    <li>DDD, com as regras de negócio concentradas no domínio.</li>
+                    <li>CQRS com MediatR, separando comandos de consultas.</li>
+                    <li>Event Sourcing para guardar o histórico das alterações.</li>
+                    <li>Validação com FluentValidation, mapeamento com AutoMapper e persistência com EF Core.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
